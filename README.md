@@ -1,9 +1,7 @@
-Custom development,
-done right.
+**Bruncsoft is a small student studio.** We build websites, web applications, AI automation,
+e-shops and marketing material, in Czech or in English.
 
-Bruncsoft is a company focused on custom software development, working with code and AI. We believe every project deserves a bespoke approach — no templates, no shortcuts.
-
-We work closely with clients to understand their specific needs and deliver solutions that drive real results — from a simple landing page to a complex backend system.
+Our open projects: [bruncsoft.com/projects](https://bruncsoft.com/projects)
 
 ---
 
