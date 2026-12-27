@@ -5,5 +5,5 @@ Our open projects: [bruncsoft.com/projects](https://bruncsoft.com/projects)
 
 ---
 
-Copyright (c) 2026 **Bruncsoft**.\
+Copyright 2026 **Bruncsoft**.\
 Created by **Viktor Brunclík**.
